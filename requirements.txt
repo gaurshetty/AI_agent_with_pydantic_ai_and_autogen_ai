@@ -1,0 +1,6 @@
+requests 
+pydantic-ai
+pydantic-ai-slim[openai]
+nest_asyncio
+autogen-agentchat
+autogen-ext[openai]
